@@ -1,0 +1,10 @@
+# Keep published archive focused on package code and docs.
+android/
+ios/
+linux/
+macos/
+web/
+windows/
+.idea/
+performance_tracker.iml
+pubspec.lock

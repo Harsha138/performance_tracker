@@ -1,0 +1,22 @@
+name: performance_tracker
+description: Lightweight API response-time tracking for Dio without affecting app flow.
+version: 0.1.0
+homepage: https://github.com/Harsha138/performance_tracker
+repository: https://github.com/Harsha138/performance_tracker
+issue_tracker: https://github.com/Harsha138/performance_tracker/issues
+documentation: https://github.com/Harsha138/performance_tracker#readme
+topics:
+  - dio
+  - network
+  - performance
+  - monitoring
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  dio: ^5.9.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.26.0
